@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: ad519619d8e6eea49b9d099b1628c8d3
+guid: 9cad9e24c56649b48acf0c9c7e7fe575
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -29,7 +29,7 @@ TextureImporter:
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
-  seamlessCubemap: 1
+  seamlessCubemap: 0
   textureFormat: 1
   maxTextureSize: 2048
   textureSettings:
